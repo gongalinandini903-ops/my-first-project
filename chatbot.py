@@ -14,7 +14,7 @@ else:
 return "Sorry,I don't understand."
 while True:
   user = input("you: ")
-  if user.Lower() == "bye":
-    print("Chatbot: goodbye!")
+  if user.lower() == "bye":
+    print("Chatbot: Goodbye!")
     break
-    print("chatbot:",Chatbot_response(user))
+    print("Chatbot:",chatbot_response(user))
