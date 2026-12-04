@@ -1,4 +1,3 @@
-# my-first-project
 # project discription
 this is a simple developed using python
 ## Features
