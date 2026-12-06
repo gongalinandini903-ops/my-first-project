@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main(){
+    char *str="Hello world";//string stored using char pointer
+    char result[50];
+    int i;
+    for(i=0;str[i]!='\0';i++){
+        result[i]=str[i]^0;//xor with 0
+    }
+    result[i]='\0';
+        printf("Original string: %s\n", str);
+        printf("After xor with 0: %s\n",result);
+    return 0;
+}
